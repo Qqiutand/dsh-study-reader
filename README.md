@@ -1,5 +1,10 @@
 # DSH Study Reader
 
+> [!WARNING]
+> **Deprecated & No Longer Maintained** — This project has been superseded by [**Literature Reader MCP**](https://github.com/Qqiutand/literature-reader-mcp), a standalone, self-hosted academic library and MCP server that works across `Codex`, `Claude Code`, `Antigravity`, and `pi` without depending on DeepSeek Harness.
+>
+> Existing DSH Study Reader libraries can be migrated losslessly (without re-running MinerU) via `node --import tsx src/migrate-dsh.ts` in the new repository.
+
 [简体中文](README.zh-CN.md)
 
 DSH Study Reader is a PDF/EPUB workspace for DeepSeek Harness. It organizes, extracts, and previews documents while providing clearly scoped evidence for document-grounded conversations.

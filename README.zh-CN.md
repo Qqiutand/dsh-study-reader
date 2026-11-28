@@ -1,5 +1,10 @@
 # DSH Study Reader
 
+> [!WARNING]
+> **已停止维护（Deprecated）** — 本项目已由全新独立版 [**Literature Reader MCP**](https://github.com/Qqiutand/literature-reader-mcp) 替代。新版不再依赖 DeepSeek Harness，提供更完整的本地书库阅读器（含移动端省流 PDF 渲染、双层公式排版与无损 LaTeX 复制、全库 FTS5 检索、Zotero 增量同步）以及面向 `Codex`、`Claude Code`、`Antigravity`、`pi` 的按书单隔离 MCP 服务。
+>
+> 原有 DSH Study Reader 书库可通过新仓库内置的 `node --import tsx src/migrate-dsh.ts` 无损迁移（不重复消耗 MinerU 解析额度）。
+
 [English](README.md)
 
 DSH Study Reader 是 DeepSeek Harness 的 PDF/EPUB 文献工作区，用于整理、解析和预览文献，并为对话提供范围明确的文献证据。
